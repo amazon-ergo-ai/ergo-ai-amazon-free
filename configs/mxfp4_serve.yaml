@@ -1,0 +1,7 @@
+model: Amazon-FMR/Ergo
+quantization: mxfp4
+active_params_b: 55
+total_params_b: 1100
+max_context_tokens: 1048576
+max_output_tokens: 131072
+engine: vllm

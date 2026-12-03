@@ -1,0 +1,5 @@
+[project]
+name = "ergo-ai-amazon-client"
+version = "1.0.0"
+description = "Self-hosting launcher and Bedrock client for Amazon Ergo-1.0 MoE"
+requires-python = ">=3.11"
